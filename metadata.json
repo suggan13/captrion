@@ -1,0 +1,8 @@
+{
+  "name": "Captrion Corporation Private Limited",
+  "description": "Enterprise manpower supply, recruitment, contract staffing, workforce management, and compliant third-party payroll solutions across India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
